@@ -33,4 +33,4 @@
 
 ## 许可证
 
-MIT License，见 [LICENSE](LICENSE)。
+AGPL v3 License，见 [LICENSE](LICENSE)。
